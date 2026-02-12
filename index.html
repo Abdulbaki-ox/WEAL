@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEAL | Investment & Budget Platform</title>
+    <meta
+      name="description"
+      content="Production-ready financial planning web app for debt repayment, budgeting, and investment discipline."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">WEAL • Fund Manager Console</p>
+        <h1>Peace Etim Investment Platform</h1>
+        <p>
+          Rule-based automation for debt repayment, budget control, emergency savings,
+          and long-term wealth building.
+        </p>
+      </div>
+      <div class="hero__cards" id="snapshotCards"></div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="panel__header">
+          <h2>Allocation Engine</h2>
+          <p>Post-loan budget structure with automatic validation against income.</p>
+        </div>
+        <div class="table-wrap">
+          <table id="budgetTable">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Amount (₦)</th>
+                <th>% of Net</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="status" id="budgetStatus"></p>
+      </section>
+
+      <section class="grid-2">
+        <article class="panel">
+          <div class="panel__header">
+            <h2>Bi-Weekly Salary Execution</h2>
+          </div>
+          <ul class="list" id="biWeeklyList"></ul>
+        </article>
+
+        <article class="panel">
+          <div class="panel__header">
+            <h2>Savings & Investment Split</h2>
+          </div>
+          <div class="table-wrap">
+            <table id="investmentTable">
+              <thead>
+                <tr>
+                  <th>Asset Class</th>
+                  <th>Monthly Allocation (₦)</th>
+                  <th>Intent</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid-2">
+        <article class="panel">
+          <div class="panel__header">
+            <h2>Loan Amortization Tracker</h2>
+            <p>36-month schedule (reducing balance at 18% p.a).</p>
+          </div>
+          <div class="table-wrap tall">
+            <table id="loanTable">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th>Opening</th>
+                  <th>Interest</th>
+                  <th>Principal</th>
+                  <th>Payment</th>
+                  <th>Closing</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel__header">
+            <h2>36-Month Projections</h2>
+          </div>
+          <div class="metric-stack" id="projectionMetrics"></div>
+          <canvas id="growthChart" width="680" height="340" aria-label="Growth chart"></canvas>
+        </article>
+      </section>
+
+      <section class="grid-2">
+        <article class="panel">
+          <div class="panel__header">
+            <h2>Workbook Blueprint</h2>
+            <p>Excel-ready structure as implementation guide.</p>
+          </div>
+          <ol class="workbook-list">
+            <li><strong>Sheet 1:</strong> Profile & Assumptions (salary, loan, rate, tenor, PMT formula)</li>
+            <li><strong>Sheet 2:</strong> Monthly Budget + conditional formatting if total ≠ salary</li>
+            <li><strong>Sheet 3:</strong> Loan Tracker (opening, interest, principal, closing)</li>
+            <li><strong>Sheet 4:</strong> Savings & Investment Growth tracker with optional returns</li>
+            <li><strong>Sheet 5:</strong> Actual vs Budget governance grid</li>
+          </ol>
+        </article>
+
+        <article class="panel">
+          <div class="panel__header">
+            <h2>Governance Rules</h2>
+          </div>
+          <ul class="list" id="governanceList"></ul>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Designed for disciplined execution: automate obligations, protect liquidity,
+        and compound capital.
+      </p>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
